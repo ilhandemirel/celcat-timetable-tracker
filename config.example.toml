@@ -1,0 +1,51 @@
+# Celcat Timetable Tracker – configuration
+# Copy this file to config.toml and fill in your own values.
+
+calendar_name = "My Timetable"     # name shown in the calendar app and on the web page
+timezone = "Europe/Warsaw"         # IANA time zone of the university
+min_events = 15                    # safety net: refuse to publish if Celcat returns fewer events than this
+transfer_warning_minutes = 15      # warn when you have less time than this to change buildings
+
+[celcat]
+# Open your timetable in Celcat, press "Share" and copy the link:
+#   https://<university>.celcat.cloud/cal/?r=<share token>
+base_url = "https://lodz.celcat.cloud/cal/"
+share_token = "YOUR_SHARE_TOKEN"   # or leave this as is and set the CELCAT_SHARE_TOKEN secret instead
+
+[semester]
+week_zero_monday = "2026-09-28"    # Monday of the week Celcat calls week 0 (first week of the academic year)
+start = "2026-10-01"               # sessions before this date are ignored
+
+# Optional: leave single occurrences out of your calendar on purpose.
+# The event id is in the calendar entry's UID ("<event id>-<date>@...").
+# [[skip]]
+# event_id = "23571"
+# date = "2026-11-03"
+# reason = "Field trip for another course on this day"
+
+# One table per course. The key ("CC", "IoT" ...) is a short code you choose.
+#   module_id      Celcat id of the subject (visible in the network requests of the Celcat page)
+#   cohort_prefix  lectures are kept when any attending group starts with this text
+#   groups         for every other class type: exactly the group(s) you attend
+#   color          colour on the web page and in the spreadsheet
+
+[courses.CC]
+module_id = "3763"
+name = "Cloud Computing Systems"
+cohort_prefix = "5IT"
+color = "#2f6fdb"
+groups = { Project = ["5IT - ERASMUS 1", "5IT - ERASMUS 2"] }
+
+[courses.IoT]
+module_id = "3551"
+name = "Internet of Things"
+cohort_prefix = "5CS"
+color = "#0f8a6a"
+groups = { Laboratory = ["5CS - Erasmus 2"] }
+
+[courses.ML]
+module_id = "3646"
+name = "Machine Learning"
+cohort_prefix = "5MMDA"
+color = "#7a4fd0"
+groups = { Project = ["5MMDA - group 1"] }

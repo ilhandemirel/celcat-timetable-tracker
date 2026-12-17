@@ -1,0 +1,67 @@
+# Configuration for the bundled demo (python -m tracker demo).
+# The data in this folder is a real semester timetable with lecturer names anonymised.
+
+calendar_name = "Demo Timetable · Winter 2026/27"
+timezone = "Europe/Warsaw"
+
+[celcat]
+base_url = "https://lodz.celcat.cloud/cal/"
+share_token = "demo"
+
+[semester]
+week_zero_monday = "2026-09-28"
+start = "2026-10-01"
+
+[[skip]]
+event_id = "23571"
+date = "2026-11-03"
+reason = "Field trip for another course on this day"
+
+[courses.CC]
+module_id = "3763"
+name = "Cloud Computing Systems"
+cohort_prefix = "5IT"
+color = "#2f6fdb"
+groups = { Project = ["5IT - ERASMUS 1", "5IT - ERASMUS 2"] }
+
+[courses.IoT]
+module_id = "3551"
+name = "Internet of Things"
+cohort_prefix = "5CS"
+color = "#0f8a6a"
+groups = { Laboratory = ["5CS - Erasmus 2"] }
+
+[courses.ML]
+module_id = "3646"
+name = "Machine Learning"
+cohort_prefix = "5MMDA"
+color = "#7a4fd0"
+groups = { Project = ["5MMDA - group 1"] }
+
+[courses.WC]
+module_id = "3569"
+name = "Wireless Communication"
+cohort_prefix = "5ETE"
+color = "#c27400"
+groups = { Laboratory = ["5ETE - Erasmus 1"] }
+
+[courses.DS]
+module_id = "3536"
+name = "Digital Systems 1"
+cohort_prefix = "3CS"
+color = "#4b6a88"
+groups = { Laboratory = ["3CS - ERASMUS"], Tutorials = ["3CS - group 1", "3CS - group 2"] }
+
+[courses.PMM]
+module_id = "3434"
+name = "Production Management Methods"
+cohort_prefix = "3BST"
+color = "#6f7d1c"
+groups = { Laboratory = ["3BSTen/fr - ERASMUS 1"] }
+
+[courses.IT]
+module_id = "3560"
+name = "Information Technologies"
+cohort_prefix = "1ETE"
+color = "#c4511f"
+groups = { Laboratory = ["1ETE - group 2"] }

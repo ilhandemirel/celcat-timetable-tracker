@@ -1,0 +1,80 @@
+name: Timetable tracker
+
+on:
+  schedule:
+    - cron: "52 18 * * *"        # daily at 18:52 UTC (19:52 in Poland in winter); GitHub may start scheduled runs late
+  workflow_dispatch:
+    inputs:
+      test_notification:
+        description: "Send a test e-mail even if nothing changed"
+        type: boolean
+        default: false
+      test_event:
+        description: 'Add a temporary refresh-test event, e.g. "2026-11-20 21:00" (leave empty for none)'
+        type: string
+        default: ""
+
+permissions:
+  contents: write                # the job commits state/ and docs/ back to the repository
+
+concurrency:
+  group: timetable-tracker       # never two checks at once; a queued one waits instead of being cancelled
+  cancel-in-progress: false
+
+jobs:
+  check:
+    # Off until you set the repository variable TRACKER_ENABLED = true
+    # (Settings → Secrets and variables → Actions → Variables).
+    if: vars.TRACKER_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Check Celcat
+        id: run
+        env:
+          CELCAT_SHARE_TOKEN: ${{ secrets.CELCAT_SHARE_TOKEN }}
+          TEST_EVENT: ${{ inputs.test_event }}
+        run: python -m tracker run --config config.toml ${TEST_EVENT:+--test-event "$TEST_EVENT"}
+
+      - name: Commit state and published files
+        run: |
+          git config user.name "timetable-bot"
+          git config user.email "timetable-bot@users.noreply.github.com"
+          git add state docs
+          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
+          git commit -m "Timetable check: ${{ steps.run.outputs.status }} ($(date -u +%F))"
+          # Another run may have pushed while this one waited in the queue.
+          # Rebase onto it ("theirs" = the commit being replayed, i.e. this run's fresh files) and retry.
+          for attempt in 1 2 3; do
+            git pull --rebase -X theirs origin "$GITHUB_REF_NAME" && git push && exit 0
+            echo "Push attempt $attempt failed, retrying in 10 s"; sleep 10
+          done
+          exit 1
+
+      - name: Send e-mail
+        if: steps.run.outputs.status == 'changed' || steps.run.outputs.status == 'failed' || inputs.test_notification
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          SMTP_HOST: ${{ vars.SMTP_HOST }}
+          SMTP_PORT: ${{ vars.SMTP_PORT }}
+        run: python -m tracker notify --status ${{ (inputs.test_notification && steps.run.outputs.status == 'unchanged') && 'test' || steps.run.outputs.status }}
+
+      - name: Keep the generated files
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tracker-output-${{ github.run_number }}
+          path: out/
+          retention-days: 14

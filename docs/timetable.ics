@@ -1,0 +1,1753 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//celcat-timetable-tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Demo Timetable · Winter 2026/27
+X-WR-TIMEZONE:Europe/Warsaw
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:23868-2026-10-02@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261002T061500Z
+DTEND:20261002T074500Z
+SUMMARY:Wireless Communication Laboratory – Group: 5ETE - Erasmus 1
+LOCATION:B9/i23 · 321A
+DESCRIPTION:Your group: 5ETE - Erasmus 1\nGroups in Celcat: 5ETE - Erasmus 
+ 1\nStaff: Lecturer A
+END:VEVENT
+BEGIN:VEVENT
+UID:22898-2026-10-02@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261002T101500Z
+DTEND:20261002T114500Z
+SUMMARY:Digital Systems 1 Lecture – everyone
+LOCATION:B9/i23 · 416
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3CS - group 1\; 3CS - g
+ roup 2\; 3CS - group 3\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:23491-2026-10-05@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261005T121500Z
+DTEND:20261005T134500Z
+SUMMARY:Machine Learning Lecture – everyone
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5MMDA - group 1\; 5MMDA
+  - group 2\nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:23492-2026-10-05@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261005T141500Z
+DTEND:20261005T154500Z
+SUMMARY:Machine Learning Project – Group: 5MMDA - group 1
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: 5MMDA - group 1\nGroups in Celcat: 5MMDA - group 1\
+ nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:24568-2026-10-05@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261005T160000Z
+DTEND:20261005T173000Z
+SUMMARY:Cloud Computing Systems Project – Group: 5IT - ERASMUS 1\, 5IT - 
+ ERASMUS 2
+LOCATION:B19 · 103
+DESCRIPTION:Your group: 5IT - ERASMUS 1\, 5IT - ERASMUS 2\nGroups in Celcat
+ : 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer D
+END:VEVENT
+BEGIN:VEVENT
+UID:23571-2026-10-06@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261006T081500Z
+DTEND:20261006T094500Z
+SUMMARY:Cloud Computing Systems Lecture – everyone
+LOCATION:B9 · F2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5IT - group 1\; 5IT - g
+ roup 2\; 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer E
+END:VEVENT
+BEGIN:VEVENT
+UID:24155-2026-10-06@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261006T121500Z
+DTEND:20261006T134500Z
+SUMMARY:Digital Systems 1 Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3CS - group 1\; 3CS - g
+ roup 2\; 3CS - group 3\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:22761-2026-10-06@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261006T151500Z
+DTEND:20261006T174500Z
+SUMMARY:Information Technologies Laboratory – Group: 1ETE - group 2
+LOCATION:B18 · lab.B
+DESCRIPTION:Your group: 1ETE - group 2\nGroups in Celcat: 1ETE - group 2\nS
+ taff: Lecturer F
+END:VEVENT
+BEGIN:VEVENT
+UID:23366-2026-10-07@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261007T101500Z
+DTEND:20261007T114500Z
+SUMMARY:Wireless Communication Lecture – everyone
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5ETE - group 1\; 5ETE -
+  group 2\nStaff: Lecturer G
+END:VEVENT
+BEGIN:VEVENT
+UID:90001-2026-10-07@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261007T121500Z
+DTEND:20261007T134500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\; 5CS - Erasmus 1\; 5CS - Erasmus 2\; 5CS - Erasmus
+  3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:23818-2026-10-07@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261007T161500Z
+DTEND:20261007T174500Z
+SUMMARY:Internet of Things Laboratory – Group: 5CS - Erasmus 2
+LOCATION:B18 · lab.M
+DESCRIPTION:Your group: 5CS - Erasmus 2\nGroups in Celcat: 5CS - Erasmus 2\
+ nStaff: Lecturer I
+END:VEVENT
+BEGIN:VEVENT
+UID:22898-2026-10-09@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261009T101500Z
+DTEND:20261009T114500Z
+SUMMARY:Digital Systems 1 Lecture – everyone
+LOCATION:B9/i23 · 416
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3CS - group 1\; 3CS - g
+ roup 2\; 3CS - group 3\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:23491-2026-10-12@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261012T121500Z
+DTEND:20261012T134500Z
+SUMMARY:Machine Learning Lecture – everyone
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5MMDA - group 1\; 5MMDA
+  - group 2\nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:23492-2026-10-12@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261012T141500Z
+DTEND:20261012T154500Z
+SUMMARY:Machine Learning Project – Group: 5MMDA - group 1
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: 5MMDA - group 1\nGroups in Celcat: 5MMDA - group 1\
+ nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:24568-2026-10-12@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261012T160000Z
+DTEND:20261012T173000Z
+SUMMARY:Cloud Computing Systems Project – Group: 5IT - ERASMUS 1\, 5IT - 
+ ERASMUS 2
+LOCATION:B19 · 103
+DESCRIPTION:Your group: 5IT - ERASMUS 1\, 5IT - ERASMUS 2\nGroups in Celcat
+ : 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer D
+END:VEVENT
+BEGIN:VEVENT
+UID:23941-2026-10-13@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261013T101500Z
+DTEND:20261013T114500Z
+SUMMARY:Digital Systems 1 Laboratory – Group: 3CS - ERASMUS
+LOCATION:B9/i23 · 204
+DESCRIPTION:Your group: 3CS - ERASMUS\nGroups in Celcat: 3CS - ERASMUS\nSta
+ ff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:24155-2026-10-13@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261013T121500Z
+DTEND:20261013T134500Z
+SUMMARY:Digital Systems 1 Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3CS - group 1\; 3CS - g
+ roup 2\; 3CS - group 3\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:22761-2026-10-13@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261013T151500Z
+DTEND:20261013T174500Z
+SUMMARY:Information Technologies Laboratory – Group: 1ETE - group 2
+LOCATION:B18 · lab.B
+DESCRIPTION:Your group: 1ETE - group 2\nGroups in Celcat: 1ETE - group 2\nS
+ taff: Lecturer F
+END:VEVENT
+BEGIN:VEVENT
+UID:23366-2026-10-14@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261014T101500Z
+DTEND:20261014T114500Z
+SUMMARY:Wireless Communication Lecture – everyone
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5ETE - group 1\; 5ETE -
+  group 2\nStaff: Lecturer G
+END:VEVENT
+BEGIN:VEVENT
+UID:90001-2026-10-14@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261014T121500Z
+DTEND:20261014T134500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\; 5CS - Erasmus 1\; 5CS - Erasmus 2\; 5CS - Erasmus
+  3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:23818-2026-10-14@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261014T161500Z
+DTEND:20261014T174500Z
+SUMMARY:Internet of Things Laboratory – Group: 5CS - Erasmus 2
+LOCATION:B18 · lab.M
+DESCRIPTION:Your group: 5CS - Erasmus 2\nGroups in Celcat: 5CS - Erasmus 2\
+ nStaff: Lecturer I
+END:VEVENT
+BEGIN:VEVENT
+UID:23868-2026-10-16@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261016T061500Z
+DTEND:20261016T074500Z
+SUMMARY:Wireless Communication Laboratory – Group: 5ETE - Erasmus 1
+LOCATION:B9/i23 · 321A
+DESCRIPTION:Your group: 5ETE - Erasmus 1\nGroups in Celcat: 5ETE - Erasmus 
+ 1\nStaff: Lecturer A
+END:VEVENT
+BEGIN:VEVENT
+UID:22898-2026-10-16@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261016T101500Z
+DTEND:20261016T114500Z
+SUMMARY:Digital Systems 1 Lecture – everyone
+LOCATION:B9/i23 · 416
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3CS - group 1\; 3CS - g
+ roup 2\; 3CS - group 3\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:23491-2026-10-19@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261019T121500Z
+DTEND:20261019T134500Z
+SUMMARY:Machine Learning Lecture – everyone
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5MMDA - group 1\; 5MMDA
+  - group 2\nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:23492-2026-10-19@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261019T141500Z
+DTEND:20261019T154500Z
+SUMMARY:Machine Learning Project – Group: 5MMDA - group 1
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: 5MMDA - group 1\nGroups in Celcat: 5MMDA - group 1\
+ nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:24568-2026-10-19@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261019T160000Z
+DTEND:20261019T173000Z
+SUMMARY:Cloud Computing Systems Project – Group: 5IT - ERASMUS 1\, 5IT - 
+ ERASMUS 2
+LOCATION:B19 · 103
+DESCRIPTION:Your group: 5IT - ERASMUS 1\, 5IT - ERASMUS 2\nGroups in Celcat
+ : 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer D
+END:VEVENT
+BEGIN:VEVENT
+UID:23571-2026-10-20@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261020T081500Z
+DTEND:20261020T094500Z
+SUMMARY:Cloud Computing Systems Lecture – everyone
+LOCATION:B9 · F2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5IT - group 1\; 5IT - g
+ roup 2\; 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer E
+END:VEVENT
+BEGIN:VEVENT
+UID:22761-2026-10-20@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261020T151500Z
+DTEND:20261020T174500Z
+SUMMARY:Information Technologies Laboratory – Group: 1ETE - group 2
+LOCATION:B18 · lab.B
+DESCRIPTION:Your group: 1ETE - group 2\nGroups in Celcat: 1ETE - group 2\nS
+ taff: Lecturer F
+END:VEVENT
+BEGIN:VEVENT
+UID:23366-2026-10-21@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261021T101500Z
+DTEND:20261021T114500Z
+SUMMARY:Wireless Communication Lecture – everyone
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5ETE - group 1\; 5ETE -
+  group 2\nStaff: Lecturer G
+END:VEVENT
+BEGIN:VEVENT
+UID:90001-2026-10-21@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261021T121500Z
+DTEND:20261021T134500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\; 5CS - Erasmus 1\; 5CS - Erasmus 2\; 5CS - Erasmus
+  3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:23818-2026-10-21@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261021T161500Z
+DTEND:20261021T174500Z
+SUMMARY:Internet of Things Laboratory – Group: 5CS - Erasmus 2
+LOCATION:B18 · lab.M
+DESCRIPTION:Your group: 5CS - Erasmus 2\nGroups in Celcat: 5CS - Erasmus 2\
+ nStaff: Lecturer I
+END:VEVENT
+BEGIN:VEVENT
+UID:23257-2026-10-23@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261023T121500Z
+DTEND:20261023T134500Z
+SUMMARY:Production Management Methods Lecture – everyone
+LOCATION:A22 · 1M02
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3BSTen - group 1\; 3BST
+ en - group 2\; 3BSTfr - group 1\; 3BSTfr - group 2\; EMPIEO/INEMA (26/27 W
+ )\; 3BSTen/fr - ERASMUS 1\; 3BSTen/fr - ERASMUS 2\; 3BSTen/fr - ERASMUS 3\
+ nStaff: Lecturer J
+END:VEVENT
+BEGIN:VEVENT
+UID:23848-2026-10-26@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261026T091500Z
+DTEND:20261026T110000Z
+SUMMARY:Production Management Methods Laboratory – Group: 3BSTen/fr - ERA
+ SMUS 1
+LOCATION:IFE-103
+DESCRIPTION:Your group: 3BSTen/fr - ERASMUS 1\nGroups in Celcat: 3BSTen/fr 
+ - ERASMUS 1\; EMPIEO/INEMA (26/27 W)\nStaff: Lecturer K
+END:VEVENT
+BEGIN:VEVENT
+UID:23491-2026-10-26@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261026T131500Z
+DTEND:20261026T144500Z
+SUMMARY:Machine Learning Lecture – everyone
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5MMDA - group 1\; 5MMDA
+  - group 2\nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:23492-2026-10-26@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261026T151500Z
+DTEND:20261026T164500Z
+SUMMARY:Machine Learning Project – Group: 5MMDA - group 1
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: 5MMDA - group 1\nGroups in Celcat: 5MMDA - group 1\
+ nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:24568-2026-10-26@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261026T170000Z
+DTEND:20261026T183000Z
+SUMMARY:Cloud Computing Systems Project – Group: 5IT - ERASMUS 1\, 5IT - 
+ ERASMUS 2
+LOCATION:B19 · 103
+DESCRIPTION:Your group: 5IT - ERASMUS 1\, 5IT - ERASMUS 2\nGroups in Celcat
+ : 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer D
+END:VEVENT
+BEGIN:VEVENT
+UID:23941-2026-10-27@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261027T111500Z
+DTEND:20261027T124500Z
+SUMMARY:Digital Systems 1 Laboratory – Group: 3CS - ERASMUS
+LOCATION:B9/i23 · 204
+DESCRIPTION:Your group: 3CS - ERASMUS\nGroups in Celcat: 3CS - ERASMUS\nSta
+ ff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:22761-2026-10-27@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261027T161500Z
+DTEND:20261027T184500Z
+SUMMARY:Information Technologies Laboratory – Group: 1ETE - group 2
+LOCATION:B18 · lab.B
+DESCRIPTION:Your group: 1ETE - group 2\nGroups in Celcat: 1ETE - group 2\nS
+ taff: Lecturer F
+END:VEVENT
+BEGIN:VEVENT
+UID:23366-2026-10-28@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261028T111500Z
+DTEND:20261028T124500Z
+SUMMARY:Wireless Communication Lecture – everyone
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5ETE - group 1\; 5ETE -
+  group 2\nStaff: Lecturer G
+END:VEVENT
+BEGIN:VEVENT
+UID:90001-2026-10-28@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261028T131500Z
+DTEND:20261028T144500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\; 5CS - Erasmus 1\; 5CS - Erasmus 2\; 5CS - Erasmus
+  3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:23818-2026-10-28@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261028T171500Z
+DTEND:20261028T184500Z
+SUMMARY:Internet of Things Laboratory – Group: 5CS - Erasmus 2
+LOCATION:B18 · lab.M
+DESCRIPTION:Your group: 5CS - Erasmus 2\nGroups in Celcat: 5CS - Erasmus 2\
+ nStaff: Lecturer I
+END:VEVENT
+BEGIN:VEVENT
+UID:23868-2026-10-30@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261030T071500Z
+DTEND:20261030T084500Z
+SUMMARY:Wireless Communication Laboratory – Group: 5ETE - Erasmus 1
+LOCATION:B9/i23 · 321A
+DESCRIPTION:Your group: 5ETE - Erasmus 1\nGroups in Celcat: 5ETE - Erasmus 
+ 1\nStaff: Lecturer A
+END:VEVENT
+BEGIN:VEVENT
+UID:22898-2026-10-30@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261030T111500Z
+DTEND:20261030T124500Z
+SUMMARY:Digital Systems 1 Lecture – everyone
+LOCATION:B9/i23 · 416
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3CS - group 1\; 3CS - g
+ roup 2\; 3CS - group 3\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:23257-2026-10-30@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261030T131500Z
+DTEND:20261030T144500Z
+SUMMARY:Production Management Methods Lecture – everyone
+LOCATION:A22 · 1M02
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3BSTen - group 1\; 3BST
+ en - group 2\; 3BSTfr - group 1\; 3BSTfr - group 2\; EMPIEO/INEMA (26/27 W
+ )\; 3BSTen/fr - ERASMUS 1\; 3BSTen/fr - ERASMUS 2\; 3BSTen/fr - ERASMUS 3\
+ nStaff: Lecturer J
+END:VEVENT
+BEGIN:VEVENT
+UID:23848-2026-11-02@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261102T091500Z
+DTEND:20261102T110000Z
+SUMMARY:Production Management Methods Laboratory – Group: 3BSTen/fr - ERA
+ SMUS 1
+LOCATION:IFE-103
+DESCRIPTION:Your group: 3BSTen/fr - ERASMUS 1\nGroups in Celcat: 3BSTen/fr 
+ - ERASMUS 1\; EMPIEO/INEMA (26/27 W)\nStaff: Lecturer K
+END:VEVENT
+BEGIN:VEVENT
+UID:23491-2026-11-02@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261102T131500Z
+DTEND:20261102T144500Z
+SUMMARY:Machine Learning Lecture – everyone
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5MMDA - group 1\; 5MMDA
+  - group 2\nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:23492-2026-11-02@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261102T151500Z
+DTEND:20261102T164500Z
+SUMMARY:Machine Learning Project – Group: 5MMDA - group 1
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: 5MMDA - group 1\nGroups in Celcat: 5MMDA - group 1\
+ nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:24568-2026-11-02@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261102T170000Z
+DTEND:20261102T183000Z
+SUMMARY:Cloud Computing Systems Project – Group: 5IT - ERASMUS 1\, 5IT - 
+ ERASMUS 2
+LOCATION:B19 · 103
+DESCRIPTION:Your group: 5IT - ERASMUS 1\, 5IT - ERASMUS 2\nGroups in Celcat
+ : 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer D
+END:VEVENT
+BEGIN:VEVENT
+UID:24808-2026-11-03@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261103T100000Z
+DTEND:20261103T120000Z
+SUMMARY:Production Management Methods Laboratory – Group: 3BSTen/fr - ERA
+ SMUS 1 – FACTORY VISIT 1 – BSH
+LOCATION:Room TBA
+DESCRIPTION:Your group: 3BSTen/fr - ERASMUS 1\nGroups in Celcat: 3BSTen/fr 
+ - ERASMUS 1\; EMPIEO/INEMA (26/27 W)\; 3BSTfr - group 1\; 3BSTfr - group 2
+ \nStaff: Lecturer K\nNote: FACTORY VISIT 1 – BSH
+END:VEVENT
+BEGIN:VEVENT
+UID:22899-2026-11-03@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261103T131500Z
+DTEND:20261103T144500Z
+SUMMARY:Digital Systems 1 Tutorials – Group: 3CS - group 1\, 3CS - group 
+ 2
+LOCATION:B9/i23 · 320A
+DESCRIPTION:Your group: 3CS - group 1\, 3CS - group 2\nGroups in Celcat: 3C
+ S - group 1\; 3CS - group 2\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:22761-2026-11-03@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261103T161500Z
+DTEND:20261103T184500Z
+SUMMARY:Information Technologies Laboratory – Group: 1ETE - group 2
+LOCATION:B18 · lab.B
+DESCRIPTION:Your group: 1ETE - group 2\nGroups in Celcat: 1ETE - group 2\nS
+ taff: Lecturer F
+END:VEVENT
+BEGIN:VEVENT
+UID:23366-2026-11-04@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261104T111500Z
+DTEND:20261104T124500Z
+SUMMARY:Wireless Communication Lecture – everyone
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5ETE - group 1\; 5ETE -
+  group 2\nStaff: Lecturer G
+END:VEVENT
+BEGIN:VEVENT
+UID:90001-2026-11-04@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261104T131500Z
+DTEND:20261104T144500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\; 5CS - Erasmus 1\; 5CS - Erasmus 2\; 5CS - Erasmus
+  3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:23818-2026-11-04@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261104T171500Z
+DTEND:20261104T184500Z
+SUMMARY:Internet of Things Laboratory – Group: 5CS - Erasmus 2
+LOCATION:B18 · lab.M
+DESCRIPTION:Your group: 5CS - Erasmus 2\nGroups in Celcat: 5CS - Erasmus 2\
+ nStaff: Lecturer I
+END:VEVENT
+BEGIN:VEVENT
+UID:22898-2026-11-06@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261106T111500Z
+DTEND:20261106T124500Z
+SUMMARY:Digital Systems 1 Lecture – everyone
+LOCATION:B9/i23 · 416
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3CS - group 1\; 3CS - g
+ roup 2\; 3CS - group 3\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:23257-2026-11-06@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261106T131500Z
+DTEND:20261106T144500Z
+SUMMARY:Production Management Methods Lecture – everyone
+LOCATION:A22 · 1M02
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3BSTen - group 1\; 3BST
+ en - group 2\; 3BSTfr - group 1\; 3BSTfr - group 2\; EMPIEO/INEMA (26/27 W
+ )\; 3BSTen/fr - ERASMUS 1\; 3BSTen/fr - ERASMUS 2\; 3BSTen/fr - ERASMUS 3\
+ nStaff: Lecturer J
+END:VEVENT
+BEGIN:VEVENT
+UID:24102-2026-11-09@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261109T111500Z
+DTEND:20261109T124500Z
+SUMMARY:Wireless Communication Lecture – everyone
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5ETE - group 1\; 5ETE -
+  group 2\nStaff: Lecturer G
+END:VEVENT
+BEGIN:VEVENT
+UID:24077-2026-11-09@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261109T131500Z
+DTEND:20261109T144500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:25063-2026-11-09@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261109T131500Z
+DTEND:20261109T144500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\; 5CS - Erasmus 1\; 5CS - Erasmus 2\; 5CS - Erasmus
+  3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:25059-2026-11-09@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261109T171500Z
+DTEND:20261109T184500Z
+SUMMARY:Internet of Things Laboratory – Group: 5CS - Erasmus 2
+LOCATION:B18 · lab.M
+DESCRIPTION:Your group: 5CS - Erasmus 2\nGroups in Celcat: 5CS - Erasmus 2\
+ nStaff: Lecturer I
+END:VEVENT
+BEGIN:VEVENT
+UID:23941-2026-11-10@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261110T111500Z
+DTEND:20261110T124500Z
+SUMMARY:Digital Systems 1 Laboratory – Group: 3CS - ERASMUS
+LOCATION:B9/i23 · 204
+DESCRIPTION:Your group: 3CS - ERASMUS\nGroups in Celcat: 3CS - ERASMUS\nSta
+ ff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:22761-2026-11-10@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261110T161500Z
+DTEND:20261110T184500Z
+SUMMARY:Information Technologies Laboratory – Group: 1ETE - group 2
+LOCATION:B18 · lab.B
+DESCRIPTION:Your group: 1ETE - group 2\nGroups in Celcat: 1ETE - group 2\nS
+ taff: Lecturer F
+END:VEVENT
+BEGIN:VEVENT
+UID:90002-2026-11-13@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261113T071500Z
+DTEND:20261113T084500Z
+SUMMARY:Wireless Communication Laboratory – Group: 5ETE - Erasmus 1
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: 5ETE - Erasmus 1\nGroups in Celcat: 5ETE - Erasmus 
+ 1\nStaff: Lecturer A
+END:VEVENT
+BEGIN:VEVENT
+UID:22898-2026-11-13@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261113T111500Z
+DTEND:20261113T124500Z
+SUMMARY:Digital Systems 1 Lecture – everyone
+LOCATION:B9/i23 · 416
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3CS - group 1\; 3CS - g
+ roup 2\; 3CS - group 3\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:23257-2026-11-13@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261113T131500Z
+DTEND:20261113T144500Z
+SUMMARY:Production Management Methods Lecture – everyone
+LOCATION:A22 · 1M02
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3BSTen - group 1\; 3BST
+ en - group 2\; 3BSTfr - group 1\; 3BSTfr - group 2\; EMPIEO/INEMA (26/27 W
+ )\; 3BSTen/fr - ERASMUS 1\; 3BSTen/fr - ERASMUS 2\; 3BSTen/fr - ERASMUS 3\
+ nStaff: Lecturer J
+END:VEVENT
+BEGIN:VEVENT
+UID:23491-2026-11-16@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261116T131500Z
+DTEND:20261116T144500Z
+SUMMARY:Machine Learning Lecture – everyone
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5MMDA - group 1\; 5MMDA
+  - group 2\nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:90003-2026-11-16@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261116T153000Z
+DTEND:20261116T170000Z
+SUMMARY:Machine Learning Project – Group: 5MMDA - group 1
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: 5MMDA - group 1\nGroups in Celcat: 5MMDA - group 1\
+ nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:24568-2026-11-16@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261116T170000Z
+DTEND:20261116T183000Z
+SUMMARY:Cloud Computing Systems Project – Group: 5IT - ERASMUS 1\, 5IT - 
+ ERASMUS 2
+LOCATION:B19 · 103
+DESCRIPTION:Your group: 5IT - ERASMUS 1\, 5IT - ERASMUS 2\nGroups in Celcat
+ : 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer D
+END:VEVENT
+BEGIN:VEVENT
+UID:23571-2026-11-17@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261117T091500Z
+DTEND:20261117T104500Z
+SUMMARY:Cloud Computing Systems Lecture – everyone
+LOCATION:B9 · F2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5IT - group 1\; 5IT - g
+ roup 2\; 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer E
+END:VEVENT
+BEGIN:VEVENT
+UID:22899-2026-11-17@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261117T131500Z
+DTEND:20261117T144500Z
+SUMMARY:Digital Systems 1 Tutorials – Group: 3CS - group 1\, 3CS - group 
+ 2
+LOCATION:B9/i23 · 320A
+DESCRIPTION:Your group: 3CS - group 1\, 3CS - group 2\nGroups in Celcat: 3C
+ S - group 1\; 3CS - group 2\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:22761-2026-11-17@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261117T161500Z
+DTEND:20261117T184500Z
+SUMMARY:Information Technologies Laboratory – Group: 1ETE - group 2
+LOCATION:B18 · lab.B
+DESCRIPTION:Your group: 1ETE - group 2\nGroups in Celcat: 1ETE - group 2\nS
+ taff: Lecturer F
+END:VEVENT
+BEGIN:VEVENT
+UID:23366-2026-11-18@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261118T111500Z
+DTEND:20261118T124500Z
+SUMMARY:Wireless Communication Lecture – everyone
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5ETE - group 1\; 5ETE -
+  group 2\nStaff: Lecturer G
+END:VEVENT
+BEGIN:VEVENT
+UID:90001-2026-11-18@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261118T131500Z
+DTEND:20261118T144500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\; 5CS - Erasmus 1\; 5CS - Erasmus 2\; 5CS - Erasmus
+  3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:23818-2026-11-18@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261118T171500Z
+DTEND:20261118T184500Z
+SUMMARY:Internet of Things Laboratory – Group: 5CS - Erasmus 2
+LOCATION:B18 · lab.M
+DESCRIPTION:Your group: 5CS - Erasmus 2\nGroups in Celcat: 5CS - Erasmus 2\
+ nStaff: Lecturer I
+END:VEVENT
+BEGIN:VEVENT
+UID:24897-2026-11-20@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261120T090000Z
+DTEND:20261120T111500Z
+SUMMARY:Production Management Methods Laboratory – Group: 3BSTen/fr - ERA
+ SMUS 1 – The White Factory - trip
+LOCATION:Room TBA
+DESCRIPTION:Your group: 3BSTen/fr - ERASMUS 1\nGroups in Celcat: 3BSTen/fr 
+ - ERASMUS 1\; EMPIEO/INEMA (26/27 W)\nStaff: Lecturer K\nNote: The White F
+ actory - trip
+END:VEVENT
+BEGIN:VEVENT
+UID:22898-2026-11-20@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261120T111500Z
+DTEND:20261120T124500Z
+SUMMARY:Digital Systems 1 Lecture – everyone
+LOCATION:B9/i23 · 416
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3CS - group 1\; 3CS - g
+ roup 2\; 3CS - group 3\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:23848-2026-11-23@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261123T091500Z
+DTEND:20261123T110000Z
+SUMMARY:Production Management Methods Laboratory – Group: 3BSTen/fr - ERA
+ SMUS 1
+LOCATION:IFE-103
+DESCRIPTION:Your group: 3BSTen/fr - ERASMUS 1\nGroups in Celcat: 3BSTen/fr 
+ - ERASMUS 1\; EMPIEO/INEMA (26/27 W)\nStaff: Lecturer K
+END:VEVENT
+BEGIN:VEVENT
+UID:23491-2026-11-23@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261123T131500Z
+DTEND:20261123T144500Z
+SUMMARY:Machine Learning Lecture – everyone
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5MMDA - group 1\; 5MMDA
+  - group 2\nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:90003-2026-11-23@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261123T153000Z
+DTEND:20261123T170000Z
+SUMMARY:Machine Learning Project – Group: 5MMDA - group 1
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: 5MMDA - group 1\nGroups in Celcat: 5MMDA - group 1\
+ nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:24568-2026-11-23@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261123T170000Z
+DTEND:20261123T183000Z
+SUMMARY:Cloud Computing Systems Project – Group: 5IT - ERASMUS 1\, 5IT - 
+ ERASMUS 2
+LOCATION:B19 · 103
+DESCRIPTION:Your group: 5IT - ERASMUS 1\, 5IT - ERASMUS 2\nGroups in Celcat
+ : 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer D
+END:VEVENT
+BEGIN:VEVENT
+UID:23941-2026-11-24@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261124T111500Z
+DTEND:20261124T124500Z
+SUMMARY:Digital Systems 1 Laboratory – Group: 3CS - ERASMUS
+LOCATION:B9/i23 · 204
+DESCRIPTION:Your group: 3CS - ERASMUS\nGroups in Celcat: 3CS - ERASMUS\nSta
+ ff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:22761-2026-11-24@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261124T161500Z
+DTEND:20261124T184500Z
+SUMMARY:Information Technologies Laboratory – Group: 1ETE - group 2
+LOCATION:B18 · lab.B
+DESCRIPTION:Your group: 1ETE - group 2\nGroups in Celcat: 1ETE - group 2\nS
+ taff: Lecturer F
+END:VEVENT
+BEGIN:VEVENT
+UID:23366-2026-11-25@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261125T111500Z
+DTEND:20261125T124500Z
+SUMMARY:Wireless Communication Lecture – everyone
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5ETE - group 1\; 5ETE -
+  group 2\nStaff: Lecturer G
+END:VEVENT
+BEGIN:VEVENT
+UID:90001-2026-11-25@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261125T131500Z
+DTEND:20261125T144500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\; 5CS - Erasmus 1\; 5CS - Erasmus 2\; 5CS - Erasmus
+  3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:23818-2026-11-25@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261125T171500Z
+DTEND:20261125T184500Z
+SUMMARY:Internet of Things Laboratory – Group: 5CS - Erasmus 2
+LOCATION:B18 · lab.M
+DESCRIPTION:Your group: 5CS - Erasmus 2\nGroups in Celcat: 5CS - Erasmus 2\
+ nStaff: Lecturer I
+END:VEVENT
+BEGIN:VEVENT
+UID:23868-2026-11-27@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261127T071500Z
+DTEND:20261127T084500Z
+SUMMARY:Wireless Communication Laboratory – Group: 5ETE - Erasmus 1
+LOCATION:B9/i23 · 321A
+DESCRIPTION:Your group: 5ETE - Erasmus 1\nGroups in Celcat: 5ETE - Erasmus 
+ 1\nStaff: Lecturer A
+END:VEVENT
+BEGIN:VEVENT
+UID:23848-2026-11-30@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261130T091500Z
+DTEND:20261130T110000Z
+SUMMARY:Production Management Methods Laboratory – Group: 3BSTen/fr - ERA
+ SMUS 1
+LOCATION:IFE-103
+DESCRIPTION:Your group: 3BSTen/fr - ERASMUS 1\nGroups in Celcat: 3BSTen/fr 
+ - ERASMUS 1\; EMPIEO/INEMA (26/27 W)\nStaff: Lecturer K
+END:VEVENT
+BEGIN:VEVENT
+UID:23491-2026-11-30@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261130T131500Z
+DTEND:20261130T144500Z
+SUMMARY:Machine Learning Lecture – everyone
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5MMDA - group 1\; 5MMDA
+  - group 2\nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:90003-2026-11-30@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261130T153000Z
+DTEND:20261130T170000Z
+SUMMARY:Machine Learning Project – Group: 5MMDA - group 1
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: 5MMDA - group 1\nGroups in Celcat: 5MMDA - group 1\
+ nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:24568-2026-11-30@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261130T170000Z
+DTEND:20261130T183000Z
+SUMMARY:Cloud Computing Systems Project – Group: 5IT - ERASMUS 1\, 5IT - 
+ ERASMUS 2
+LOCATION:B19 · 103
+DESCRIPTION:Your group: 5IT - ERASMUS 1\, 5IT - ERASMUS 2\nGroups in Celcat
+ : 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer D
+END:VEVENT
+BEGIN:VEVENT
+UID:23571-2026-12-01@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261201T091500Z
+DTEND:20261201T104500Z
+SUMMARY:Cloud Computing Systems Lecture – everyone
+LOCATION:B9 · F2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5IT - group 1\; 5IT - g
+ roup 2\; 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer E
+END:VEVENT
+BEGIN:VEVENT
+UID:22899-2026-12-01@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261201T131500Z
+DTEND:20261201T144500Z
+SUMMARY:Digital Systems 1 Tutorials – Group: 3CS - group 1\, 3CS - group 
+ 2
+LOCATION:B9/i23 · 320A
+DESCRIPTION:Your group: 3CS - group 1\, 3CS - group 2\nGroups in Celcat: 3C
+ S - group 1\; 3CS - group 2\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:22761-2026-12-01@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261201T161500Z
+DTEND:20261201T184500Z
+SUMMARY:Information Technologies Laboratory – Group: 1ETE - group 2
+LOCATION:B18 · lab.B
+DESCRIPTION:Your group: 1ETE - group 2\nGroups in Celcat: 1ETE - group 2\nS
+ taff: Lecturer F
+END:VEVENT
+BEGIN:VEVENT
+UID:23366-2026-12-02@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261202T111500Z
+DTEND:20261202T124500Z
+SUMMARY:Wireless Communication Lecture – everyone
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5ETE - group 1\; 5ETE -
+  group 2\nStaff: Lecturer G
+END:VEVENT
+BEGIN:VEVENT
+UID:90001-2026-12-02@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261202T131500Z
+DTEND:20261202T144500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\; 5CS - Erasmus 1\; 5CS - Erasmus 2\; 5CS - Erasmus
+  3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:23818-2026-12-02@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261202T171500Z
+DTEND:20261202T184500Z
+SUMMARY:Internet of Things Laboratory – Group: 5CS - Erasmus 2
+LOCATION:B18 · lab.M
+DESCRIPTION:Your group: 5CS - Erasmus 2\nGroups in Celcat: 5CS - Erasmus 2\
+ nStaff: Lecturer I
+END:VEVENT
+BEGIN:VEVENT
+UID:22898-2026-12-04@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261204T111500Z
+DTEND:20261204T124500Z
+SUMMARY:Digital Systems 1 Lecture – everyone
+LOCATION:B9/i23 · 416
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3CS - group 1\; 3CS - g
+ roup 2\; 3CS - group 3\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:24841-2026-12-04@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261204T131500Z
+DTEND:20261204T171500Z
+SUMMARY:Production Management Methods Lecture – everyone
+LOCATION:A22 · 1M02
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3BSTen - group 1\; 3BST
+ en - group 2\; 3BSTfr - group 1\; 3BSTfr - group 2\; EMPIEO/INEMA (26/27 W
+ )\; 3BSTen/fr - ERASMUS 1\; 3BSTen/fr - ERASMUS 2\; 3BSTen/fr - ERASMUS 3\
+ nStaff: Lecturer J
+END:VEVENT
+BEGIN:VEVENT
+UID:23848-2026-12-07@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261207T091500Z
+DTEND:20261207T110000Z
+SUMMARY:Production Management Methods Laboratory – Group: 3BSTen/fr - ERA
+ SMUS 1
+LOCATION:IFE-103
+DESCRIPTION:Your group: 3BSTen/fr - ERASMUS 1\nGroups in Celcat: 3BSTen/fr 
+ - ERASMUS 1\; EMPIEO/INEMA (26/27 W)\nStaff: Lecturer K
+END:VEVENT
+BEGIN:VEVENT
+UID:23491-2026-12-07@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261207T131500Z
+DTEND:20261207T144500Z
+SUMMARY:Machine Learning Lecture – everyone
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5MMDA - group 1\; 5MMDA
+  - group 2\nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:90003-2026-12-07@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261207T153000Z
+DTEND:20261207T170000Z
+SUMMARY:Machine Learning Project – Group: 5MMDA - group 1
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: 5MMDA - group 1\nGroups in Celcat: 5MMDA - group 1\
+ nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:24568-2026-12-07@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261207T170000Z
+DTEND:20261207T183000Z
+SUMMARY:Cloud Computing Systems Project – Group: 5IT - ERASMUS 1\, 5IT - 
+ ERASMUS 2
+LOCATION:B19 · 103
+DESCRIPTION:Your group: 5IT - ERASMUS 1\, 5IT - ERASMUS 2\nGroups in Celcat
+ : 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer D
+END:VEVENT
+BEGIN:VEVENT
+UID:23941-2026-12-08@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261208T111500Z
+DTEND:20261208T124500Z
+SUMMARY:Digital Systems 1 Laboratory – Group: 3CS - ERASMUS
+LOCATION:B9/i23 · 204
+DESCRIPTION:Your group: 3CS - ERASMUS\nGroups in Celcat: 3CS - ERASMUS\nSta
+ ff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:22761-2026-12-08@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261208T161500Z
+DTEND:20261208T184500Z
+SUMMARY:Information Technologies Laboratory – Group: 1ETE - group 2
+LOCATION:B18 · lab.B
+DESCRIPTION:Your group: 1ETE - group 2\nGroups in Celcat: 1ETE - group 2\nS
+ taff: Lecturer F
+END:VEVENT
+BEGIN:VEVENT
+UID:23366-2026-12-09@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261209T111500Z
+DTEND:20261209T124500Z
+SUMMARY:Wireless Communication Lecture – everyone
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5ETE - group 1\; 5ETE -
+  group 2\nStaff: Lecturer G
+END:VEVENT
+BEGIN:VEVENT
+UID:90001-2026-12-09@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261209T131500Z
+DTEND:20261209T144500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\; 5CS - Erasmus 1\; 5CS - Erasmus 2\; 5CS - Erasmus
+  3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:23818-2026-12-09@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261209T171500Z
+DTEND:20261209T184500Z
+SUMMARY:Internet of Things Laboratory – Group: 5CS - Erasmus 2
+LOCATION:B18 · lab.M
+DESCRIPTION:Your group: 5CS - Erasmus 2\nGroups in Celcat: 5CS - Erasmus 2\
+ nStaff: Lecturer I
+END:VEVENT
+BEGIN:VEVENT
+UID:23868-2026-12-11@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261211T071500Z
+DTEND:20261211T084500Z
+SUMMARY:Wireless Communication Laboratory – Group: 5ETE - Erasmus 1
+LOCATION:B9/i23 · 321A
+DESCRIPTION:Your group: 5ETE - Erasmus 1\nGroups in Celcat: 5ETE - Erasmus 
+ 1\nStaff: Lecturer A
+END:VEVENT
+BEGIN:VEVENT
+UID:22898-2026-12-11@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261211T111500Z
+DTEND:20261211T124500Z
+SUMMARY:Digital Systems 1 Lecture – everyone
+LOCATION:B9/i23 · 416
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3CS - group 1\; 3CS - g
+ roup 2\; 3CS - group 3\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:23257-2026-12-11@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261211T131500Z
+DTEND:20261211T144500Z
+SUMMARY:Production Management Methods Lecture – everyone
+LOCATION:A22 · 1M02
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3BSTen - group 1\; 3BST
+ en - group 2\; 3BSTfr - group 1\; 3BSTfr - group 2\; EMPIEO/INEMA (26/27 W
+ )\; 3BSTen/fr - ERASMUS 1\; 3BSTen/fr - ERASMUS 2\; 3BSTen/fr - ERASMUS 3\
+ nStaff: Lecturer J
+END:VEVENT
+BEGIN:VEVENT
+UID:23848-2026-12-14@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261214T091500Z
+DTEND:20261214T110000Z
+SUMMARY:Production Management Methods Laboratory – Group: 3BSTen/fr - ERA
+ SMUS 1
+LOCATION:IFE-103
+DESCRIPTION:Your group: 3BSTen/fr - ERASMUS 1\nGroups in Celcat: 3BSTen/fr 
+ - ERASMUS 1\; EMPIEO/INEMA (26/27 W)\nStaff: Lecturer K
+END:VEVENT
+BEGIN:VEVENT
+UID:23491-2026-12-14@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261214T131500Z
+DTEND:20261214T144500Z
+SUMMARY:Machine Learning Lecture – everyone
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5MMDA - group 1\; 5MMDA
+  - group 2\nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:90003-2026-12-14@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261214T153000Z
+DTEND:20261214T170000Z
+SUMMARY:Machine Learning Project – Group: 5MMDA - group 1
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: 5MMDA - group 1\nGroups in Celcat: 5MMDA - group 1\
+ nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:24568-2026-12-14@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261214T170000Z
+DTEND:20261214T183000Z
+SUMMARY:Cloud Computing Systems Project – Group: 5IT - ERASMUS 1\, 5IT - 
+ ERASMUS 2
+LOCATION:B19 · 103
+DESCRIPTION:Your group: 5IT - ERASMUS 1\, 5IT - ERASMUS 2\nGroups in Celcat
+ : 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer D
+END:VEVENT
+BEGIN:VEVENT
+UID:23571-2026-12-15@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261215T091500Z
+DTEND:20261215T104500Z
+SUMMARY:Cloud Computing Systems Lecture – everyone
+LOCATION:B9 · F2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5IT - group 1\; 5IT - g
+ roup 2\; 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer E
+END:VEVENT
+BEGIN:VEVENT
+UID:22899-2026-12-15@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261215T131500Z
+DTEND:20261215T144500Z
+SUMMARY:Digital Systems 1 Tutorials – Group: 3CS - group 1\, 3CS - group 
+ 2
+LOCATION:B9/i23 · 320A
+DESCRIPTION:Your group: 3CS - group 1\, 3CS - group 2\nGroups in Celcat: 3C
+ S - group 1\; 3CS - group 2\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:22761-2026-12-15@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261215T161500Z
+DTEND:20261215T184500Z
+SUMMARY:Information Technologies Laboratory – Group: 1ETE - group 2
+LOCATION:B18 · lab.B
+DESCRIPTION:Your group: 1ETE - group 2\nGroups in Celcat: 1ETE - group 2\nS
+ taff: Lecturer F
+END:VEVENT
+BEGIN:VEVENT
+UID:23366-2026-12-16@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261216T111500Z
+DTEND:20261216T124500Z
+SUMMARY:Wireless Communication Lecture – everyone
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5ETE - group 1\; 5ETE -
+  group 2\nStaff: Lecturer G
+END:VEVENT
+BEGIN:VEVENT
+UID:90001-2026-12-16@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261216T131500Z
+DTEND:20261216T144500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\; 5CS - Erasmus 1\; 5CS - Erasmus 2\; 5CS - Erasmus
+  3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:23818-2026-12-16@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261216T171500Z
+DTEND:20261216T184500Z
+SUMMARY:Internet of Things Laboratory – Group: 5CS - Erasmus 2
+LOCATION:B18 · lab.M
+DESCRIPTION:Your group: 5CS - Erasmus 2\nGroups in Celcat: 5CS - Erasmus 2\
+ nStaff: Lecturer I
+END:VEVENT
+BEGIN:VEVENT
+UID:22898-2026-12-18@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261218T111500Z
+DTEND:20261218T124500Z
+SUMMARY:Digital Systems 1 Lecture – everyone
+LOCATION:B9/i23 · 416
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3CS - group 1\; 3CS - g
+ roup 2\; 3CS - group 3\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:23257-2026-12-18@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261218T131500Z
+DTEND:20261218T144500Z
+SUMMARY:Production Management Methods Lecture – everyone
+LOCATION:A22 · 1M02
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3BSTen - group 1\; 3BST
+ en - group 2\; 3BSTfr - group 1\; 3BSTfr - group 2\; EMPIEO/INEMA (26/27 W
+ )\; 3BSTen/fr - ERASMUS 1\; 3BSTen/fr - ERASMUS 2\; 3BSTen/fr - ERASMUS 3\
+ nStaff: Lecturer J
+END:VEVENT
+BEGIN:VEVENT
+UID:23848-2026-12-21@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261221T091500Z
+DTEND:20261221T110000Z
+SUMMARY:Production Management Methods Laboratory – Group: 3BSTen/fr - ERA
+ SMUS 1
+LOCATION:IFE-103
+DESCRIPTION:Your group: 3BSTen/fr - ERASMUS 1\nGroups in Celcat: 3BSTen/fr 
+ - ERASMUS 1\; EMPIEO/INEMA (26/27 W)\nStaff: Lecturer K
+END:VEVENT
+BEGIN:VEVENT
+UID:23491-2026-12-21@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261221T131500Z
+DTEND:20261221T144500Z
+SUMMARY:Machine Learning Lecture – everyone
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5MMDA - group 1\; 5MMDA
+  - group 2\nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:90003-2026-12-21@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261221T153000Z
+DTEND:20261221T170000Z
+SUMMARY:Machine Learning Project – Group: 5MMDA - group 1
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: 5MMDA - group 1\nGroups in Celcat: 5MMDA - group 1\
+ nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:24568-2026-12-21@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261221T170000Z
+DTEND:20261221T183000Z
+SUMMARY:Cloud Computing Systems Project – Group: 5IT - ERASMUS 1\, 5IT - 
+ ERASMUS 2
+LOCATION:B19 · 103
+DESCRIPTION:Your group: 5IT - ERASMUS 1\, 5IT - ERASMUS 2\nGroups in Celcat
+ : 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer D
+END:VEVENT
+BEGIN:VEVENT
+UID:24103-2026-12-22@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261222T111500Z
+DTEND:20261222T124500Z
+SUMMARY:Wireless Communication Lecture – everyone
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5ETE - group 1\; 5ETE -
+  group 2\nStaff: Lecturer G
+END:VEVENT
+BEGIN:VEVENT
+UID:24078-2026-12-22@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20261222T131500Z
+DTEND:20261222T144500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:23848-2027-01-11@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270111T091500Z
+DTEND:20270111T110000Z
+SUMMARY:Production Management Methods Laboratory – Group: 3BSTen/fr - ERA
+ SMUS 1
+LOCATION:IFE-103
+DESCRIPTION:Your group: 3BSTen/fr - ERASMUS 1\nGroups in Celcat: 3BSTen/fr 
+ - ERASMUS 1\; EMPIEO/INEMA (26/27 W)\nStaff: Lecturer K
+END:VEVENT
+BEGIN:VEVENT
+UID:23491-2027-01-11@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270111T131500Z
+DTEND:20270111T144500Z
+SUMMARY:Machine Learning Lecture – everyone
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5MMDA - group 1\; 5MMDA
+  - group 2\nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:90003-2027-01-11@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270111T153000Z
+DTEND:20270111T170000Z
+SUMMARY:Machine Learning Project – Group: 5MMDA - group 1
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: 5MMDA - group 1\nGroups in Celcat: 5MMDA - group 1\
+ nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:24568-2027-01-11@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270111T170000Z
+DTEND:20270111T183000Z
+SUMMARY:Cloud Computing Systems Project – Group: 5IT - ERASMUS 1\, 5IT - 
+ ERASMUS 2
+LOCATION:B19 · 103
+DESCRIPTION:Your group: 5IT - ERASMUS 1\, 5IT - ERASMUS 2\nGroups in Celcat
+ : 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer D
+END:VEVENT
+BEGIN:VEVENT
+UID:23941-2027-01-12@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270112T111500Z
+DTEND:20270112T124500Z
+SUMMARY:Digital Systems 1 Laboratory – Group: 3CS - ERASMUS
+LOCATION:B9/i23 · 204
+DESCRIPTION:Your group: 3CS - ERASMUS\nGroups in Celcat: 3CS - ERASMUS\nSta
+ ff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:22761-2027-01-12@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270112T161500Z
+DTEND:20270112T184500Z
+SUMMARY:Information Technologies Laboratory – Group: 1ETE - group 2
+LOCATION:B18 · lab.B
+DESCRIPTION:Your group: 1ETE - group 2\nGroups in Celcat: 1ETE - group 2\nS
+ taff: Lecturer F
+END:VEVENT
+BEGIN:VEVENT
+UID:23366-2027-01-13@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270113T111500Z
+DTEND:20270113T124500Z
+SUMMARY:Wireless Communication Lecture – everyone
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5ETE - group 1\; 5ETE -
+  group 2\nStaff: Lecturer G
+END:VEVENT
+BEGIN:VEVENT
+UID:90001-2027-01-13@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270113T131500Z
+DTEND:20270113T144500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\; 5CS - Erasmus 1\; 5CS - Erasmus 2\; 5CS - Erasmus
+  3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:23818-2027-01-13@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270113T171500Z
+DTEND:20270113T184500Z
+SUMMARY:Internet of Things Laboratory – Group: 5CS - Erasmus 2
+LOCATION:B18 · lab.M
+DESCRIPTION:Your group: 5CS - Erasmus 2\nGroups in Celcat: 5CS - Erasmus 2\
+ nStaff: Lecturer I
+END:VEVENT
+BEGIN:VEVENT
+UID:23868-2027-01-15@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270115T071500Z
+DTEND:20270115T084500Z
+SUMMARY:Wireless Communication Laboratory – Group: 5ETE - Erasmus 1
+LOCATION:B9/i23 · 321A
+DESCRIPTION:Your group: 5ETE - Erasmus 1\nGroups in Celcat: 5ETE - Erasmus 
+ 1\nStaff: Lecturer A
+END:VEVENT
+BEGIN:VEVENT
+UID:22898-2027-01-15@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270115T111500Z
+DTEND:20270115T124500Z
+SUMMARY:Digital Systems 1 Lecture – everyone
+LOCATION:B9/i23 · 416
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3CS - group 1\; 3CS - g
+ roup 2\; 3CS - group 3\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:23848-2027-01-18@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270118T091500Z
+DTEND:20270118T110000Z
+SUMMARY:Production Management Methods Laboratory – Group: 3BSTen/fr - ERA
+ SMUS 1
+LOCATION:IFE-103
+DESCRIPTION:Your group: 3BSTen/fr - ERASMUS 1\nGroups in Celcat: 3BSTen/fr 
+ - ERASMUS 1\; EMPIEO/INEMA (26/27 W)\nStaff: Lecturer K
+END:VEVENT
+BEGIN:VEVENT
+UID:23491-2027-01-18@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270118T131500Z
+DTEND:20270118T144500Z
+SUMMARY:Machine Learning Lecture – everyone
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5MMDA - group 1\; 5MMDA
+  - group 2\nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:90003-2027-01-18@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270118T153000Z
+DTEND:20270118T170000Z
+SUMMARY:Machine Learning Project – Group: 5MMDA - group 1
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: 5MMDA - group 1\nGroups in Celcat: 5MMDA - group 1\
+ nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:24568-2027-01-18@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270118T170000Z
+DTEND:20270118T183000Z
+SUMMARY:Cloud Computing Systems Project – Group: 5IT - ERASMUS 1\, 5IT - 
+ ERASMUS 2
+LOCATION:B19 · 103
+DESCRIPTION:Your group: 5IT - ERASMUS 1\, 5IT - ERASMUS 2\nGroups in Celcat
+ : 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer D
+END:VEVENT
+BEGIN:VEVENT
+UID:23571-2027-01-19@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270119T091500Z
+DTEND:20270119T104500Z
+SUMMARY:Cloud Computing Systems Lecture – everyone
+LOCATION:B9 · F2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5IT - group 1\; 5IT - g
+ roup 2\; 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer E
+END:VEVENT
+BEGIN:VEVENT
+UID:22899-2027-01-19@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270119T131500Z
+DTEND:20270119T144500Z
+SUMMARY:Digital Systems 1 Tutorials – Group: 3CS - group 1\, 3CS - group 
+ 2
+LOCATION:B9/i23 · 320A
+DESCRIPTION:Your group: 3CS - group 1\, 3CS - group 2\nGroups in Celcat: 3C
+ S - group 1\; 3CS - group 2\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:22761-2027-01-19@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270119T161500Z
+DTEND:20270119T184500Z
+SUMMARY:Information Technologies Laboratory – Group: 1ETE - group 2
+LOCATION:B18 · lab.B
+DESCRIPTION:Your group: 1ETE - group 2\nGroups in Celcat: 1ETE - group 2\nS
+ taff: Lecturer F
+END:VEVENT
+BEGIN:VEVENT
+UID:23366-2027-01-20@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270120T111500Z
+DTEND:20270120T124500Z
+SUMMARY:Wireless Communication Lecture – everyone
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5ETE - group 1\; 5ETE -
+  group 2\nStaff: Lecturer G
+END:VEVENT
+BEGIN:VEVENT
+UID:90001-2027-01-20@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270120T131500Z
+DTEND:20270120T144500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\; 5CS - Erasmus 1\; 5CS - Erasmus 2\; 5CS - Erasmus
+  3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:23818-2027-01-20@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270120T171500Z
+DTEND:20270120T184500Z
+SUMMARY:Internet of Things Laboratory – Group: 5CS - Erasmus 2
+LOCATION:B18 · lab.M
+DESCRIPTION:Your group: 5CS - Erasmus 2\nGroups in Celcat: 5CS - Erasmus 2\
+ nStaff: Lecturer I
+END:VEVENT
+BEGIN:VEVENT
+UID:22898-2027-01-22@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270122T111500Z
+DTEND:20270122T124500Z
+SUMMARY:Digital Systems 1 Lecture – everyone
+LOCATION:B9/i23 · 416
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3CS - group 1\; 3CS - g
+ roup 2\; 3CS - group 3\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:23848-2027-01-25@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270125T091500Z
+DTEND:20270125T110000Z
+SUMMARY:Production Management Methods Laboratory – Group: 3BSTen/fr - ERA
+ SMUS 1
+LOCATION:IFE-103
+DESCRIPTION:Your group: 3BSTen/fr - ERASMUS 1\nGroups in Celcat: 3BSTen/fr 
+ - ERASMUS 1\; EMPIEO/INEMA (26/27 W)\nStaff: Lecturer K
+END:VEVENT
+BEGIN:VEVENT
+UID:23491-2027-01-25@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270125T131500Z
+DTEND:20270125T144500Z
+SUMMARY:Machine Learning Lecture – everyone
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5MMDA - group 1\; 5MMDA
+  - group 2\nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:90003-2027-01-25@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270125T153000Z
+DTEND:20270125T170000Z
+SUMMARY:Machine Learning Project – Group: 5MMDA - group 1
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: 5MMDA - group 1\nGroups in Celcat: 5MMDA - group 1\
+ nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:24568-2027-01-25@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270125T170000Z
+DTEND:20270125T183000Z
+SUMMARY:Cloud Computing Systems Project – Group: 5IT - ERASMUS 1\, 5IT - 
+ ERASMUS 2
+LOCATION:B19 · 103
+DESCRIPTION:Your group: 5IT - ERASMUS 1\, 5IT - ERASMUS 2\nGroups in Celcat
+ : 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer D
+END:VEVENT
+BEGIN:VEVENT
+UID:23941-2027-01-26@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270126T111500Z
+DTEND:20270126T124500Z
+SUMMARY:Digital Systems 1 Laboratory – Group: 3CS - ERASMUS
+LOCATION:B9/i23 · 204
+DESCRIPTION:Your group: 3CS - ERASMUS\nGroups in Celcat: 3CS - ERASMUS\nSta
+ ff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:22761-2027-01-26@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270126T161500Z
+DTEND:20270126T184500Z
+SUMMARY:Information Technologies Laboratory – Group: 1ETE - group 2
+LOCATION:B18 · lab.B
+DESCRIPTION:Your group: 1ETE - group 2\nGroups in Celcat: 1ETE - group 2\nS
+ taff: Lecturer F
+END:VEVENT
+BEGIN:VEVENT
+UID:23366-2027-01-27@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270127T111500Z
+DTEND:20270127T124500Z
+SUMMARY:Wireless Communication Lecture – everyone
+LOCATION:B9/i23 · 415
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5ETE - group 1\; 5ETE -
+  group 2\nStaff: Lecturer G
+END:VEVENT
+BEGIN:VEVENT
+UID:90001-2027-01-27@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270127T131500Z
+DTEND:20270127T144500Z
+SUMMARY:Internet of Things Lecture – everyone
+LOCATION:B18 · AULA A2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5CS - group 2\; 5CS - g
+ roup 1\; 5CS - group 3\; 5CS - Erasmus 1\; 5CS - Erasmus 2\; 5CS - Erasmus
+  3\nStaff: Lecturer H
+END:VEVENT
+BEGIN:VEVENT
+UID:23818-2027-01-27@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270127T171500Z
+DTEND:20270127T184500Z
+SUMMARY:Internet of Things Laboratory – Group: 5CS - Erasmus 2
+LOCATION:B18 · lab.M
+DESCRIPTION:Your group: 5CS - Erasmus 2\nGroups in Celcat: 5CS - Erasmus 2\
+ nStaff: Lecturer I
+END:VEVENT
+BEGIN:VEVENT
+UID:23868-2027-01-29@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270129T071500Z
+DTEND:20270129T084500Z
+SUMMARY:Wireless Communication Laboratory – Group: 5ETE - Erasmus 1
+LOCATION:B9/i23 · 321A
+DESCRIPTION:Your group: 5ETE - Erasmus 1\nGroups in Celcat: 5ETE - Erasmus 
+ 1\nStaff: Lecturer A
+END:VEVENT
+BEGIN:VEVENT
+UID:22898-2027-01-29@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270129T111500Z
+DTEND:20270129T124500Z
+SUMMARY:Digital Systems 1 Lecture – everyone
+LOCATION:B9/i23 · 416
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 3CS - group 1\; 3CS - g
+ roup 2\; 3CS - group 3\nStaff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:23848-2027-02-01@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270201T091500Z
+DTEND:20270201T110000Z
+SUMMARY:Production Management Methods Laboratory – Group: 3BSTen/fr - ERA
+ SMUS 1
+LOCATION:IFE-103
+DESCRIPTION:Your group: 3BSTen/fr - ERASMUS 1\nGroups in Celcat: 3BSTen/fr 
+ - ERASMUS 1\; EMPIEO/INEMA (26/27 W)\nStaff: Lecturer K
+END:VEVENT
+BEGIN:VEVENT
+UID:23491-2027-02-01@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270201T131500Z
+DTEND:20270201T144500Z
+SUMMARY:Machine Learning Lecture – everyone
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5MMDA - group 1\; 5MMDA
+  - group 2\nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:90003-2027-02-01@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270201T153000Z
+DTEND:20270201T170000Z
+SUMMARY:Machine Learning Project – Group: 5MMDA - group 1
+LOCATION:B14 · 2.11
+DESCRIPTION:Your group: 5MMDA - group 1\nGroups in Celcat: 5MMDA - group 1\
+ nStaff: Lecturer C
+END:VEVENT
+BEGIN:VEVENT
+UID:24568-2027-02-01@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270201T170000Z
+DTEND:20270201T183000Z
+SUMMARY:Cloud Computing Systems Project – Group: 5IT - ERASMUS 1\, 5IT - 
+ ERASMUS 2
+LOCATION:B19 · 103
+DESCRIPTION:Your group: 5IT - ERASMUS 1\, 5IT - ERASMUS 2\nGroups in Celcat
+ : 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer D
+END:VEVENT
+BEGIN:VEVENT
+UID:23571-2027-02-02@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270202T091500Z
+DTEND:20270202T104500Z
+SUMMARY:Cloud Computing Systems Lecture – everyone
+LOCATION:B9 · F2
+DESCRIPTION:Your group: everyone\nGroups in Celcat: 5IT - group 1\; 5IT - g
+ roup 2\; 5IT - ERASMUS 1\; 5IT - ERASMUS 2\nStaff: Lecturer E
+END:VEVENT
+BEGIN:VEVENT
+UID:23941-2027-02-02@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270202T111500Z
+DTEND:20270202T124500Z
+SUMMARY:Digital Systems 1 Laboratory – Group: 3CS - ERASMUS
+LOCATION:B9/i23 · 204
+DESCRIPTION:Your group: 3CS - ERASMUS\nGroups in Celcat: 3CS - ERASMUS\nSta
+ ff: Lecturer B
+END:VEVENT
+BEGIN:VEVENT
+UID:22761-2027-02-02@celcat-timetable-tracker
+DTSTAMP:20261102T185200Z
+DTSTART:20270202T161500Z
+DTEND:20270202T184500Z
+SUMMARY:Information Technologies Laboratory – Group: 1ETE - group 2
+LOCATION:B18 · lab.B
+DESCRIPTION:Your group: 1ETE - group 2\nGroups in Celcat: 1ETE - group 2\nS
+ taff: Lecturer F
+END:VEVENT
+END:VCALENDAR
